@@ -1,0 +1,30 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <script src="{% static 'js/tailwindcss.js' %}"></script>
+  </head>
+  <body>
+    <nav class="bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+        <div class="flex h-16">
+          <div class="flex-shrink-0">
+            <a
+             href="/"
+             class="text-xl font-bold text-blue-500 flex item-center"
+             >
+               <img
+               src="{% static 'img/images.jpg'%}"
+               alt=""
+               class="w-20 g-22 inline-block align-middle mr-2"
+               />Todo
+            </a>
+        </div>
+      </div>
+    </nav>
+    {% block content %}{% endblock %}
+ </body>
+ </html>
